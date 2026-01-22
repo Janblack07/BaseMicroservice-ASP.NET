@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "BaseMicroservice.Application/1.0.0": {
+        "dependencies": {
+          "BaseMicroservice.Domain": "1.0.0"
+        },
+        "runtime": {
+          "BaseMicroservice.Application.dll": {}
+        }
+      },
+      "BaseMicroservice.Domain/1.0.0": {
+        "runtime": {
+          "BaseMicroservice.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BaseMicroservice.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BaseMicroservice.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

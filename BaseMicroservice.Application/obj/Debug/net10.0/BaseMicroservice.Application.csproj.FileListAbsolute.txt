@@ -1,0 +1,15 @@
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Application\bin\Debug\net10.0\BaseMicroservice.Application.deps.json
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Application\bin\Debug\net10.0\BaseMicroservice.Application.dll
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Application\bin\Debug\net10.0\BaseMicroservice.Application.pdb
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Application\bin\Debug\net10.0\BaseMicroservice.Domain.dll
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Application\bin\Debug\net10.0\BaseMicroservice.Domain.pdb
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Application\obj\Debug\net10.0\BaseMicroservice.Application.csproj.AssemblyReference.cache
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Application\obj\Debug\net10.0\BaseMicroservice.Application.GeneratedMSBuildEditorConfig.editorconfig
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Application\obj\Debug\net10.0\BaseMicroservice.Application.AssemblyInfoInputs.cache
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Application\obj\Debug\net10.0\BaseMicroservice.Application.AssemblyInfo.cs
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Application\obj\Debug\net10.0\BaseMicroservice.Application.csproj.CoreCompileInputs.cache
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Application\obj\Debug\net10.0\BaseMicr.3F0378F5.Up2Date
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Application\obj\Debug\net10.0\BaseMicroservice.Application.dll
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Application\obj\Debug\net10.0\refint\BaseMicroservice.Application.dll
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Application\obj\Debug\net10.0\BaseMicroservice.Application.pdb
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Application\obj\Debug\net10.0\ref\BaseMicroservice.Application.dll
