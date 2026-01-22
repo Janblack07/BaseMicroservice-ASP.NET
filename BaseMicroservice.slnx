@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BaseMicroservice.Api/BaseMicroservice.Api.csproj" />
+  <Project Path="BaseMicroservice.Application/BaseMicroservice.Application.csproj" />
+  <Project Path="BaseMicroservice.Domain/BaseMicroservice.Domain.csproj" />
+  <Project Path="BaseMicroservice.Infrastructure/BaseMicroservice.Infrastructure.csproj" />
+</Solution>
