@@ -1,0 +1,17 @@
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Infrastructure\bin\Debug\net10.0\BaseMicroservice.Infrastructure.deps.json
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Infrastructure\bin\Debug\net10.0\BaseMicroservice.Infrastructure.dll
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Infrastructure\bin\Debug\net10.0\BaseMicroservice.Infrastructure.pdb
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Infrastructure\bin\Debug\net10.0\BaseMicroservice.Application.dll
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Infrastructure\bin\Debug\net10.0\BaseMicroservice.Domain.dll
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Infrastructure\bin\Debug\net10.0\BaseMicroservice.Application.pdb
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Infrastructure\bin\Debug\net10.0\BaseMicroservice.Domain.pdb
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Infrastructure\obj\Debug\net10.0\BaseMicroservice.Infrastructure.csproj.AssemblyReference.cache
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Infrastructure\obj\Debug\net10.0\BaseMicroservice.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Infrastructure\obj\Debug\net10.0\BaseMicroservice.Infrastructure.AssemblyInfoInputs.cache
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Infrastructure\obj\Debug\net10.0\BaseMicroservice.Infrastructure.AssemblyInfo.cs
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Infrastructure\obj\Debug\net10.0\BaseMicroservice.Infrastructure.csproj.CoreCompileInputs.cache
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Infrastructure\obj\Debug\net10.0\BaseMicr.02DD748C.Up2Date
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Infrastructure\obj\Debug\net10.0\BaseMicroservice.Infrastructure.dll
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Infrastructure\obj\Debug\net10.0\refint\BaseMicroservice.Infrastructure.dll
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Infrastructure\obj\Debug\net10.0\BaseMicroservice.Infrastructure.pdb
+F:\Programas\.NET\BaseMicroservice\BaseMicroservice.Infrastructure\obj\Debug\net10.0\ref\BaseMicroservice.Infrastructure.dll
